@@ -16,7 +16,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .announcement-inner>span{display:flex;align-items:center;gap:9px}
 .announcement-inner i,.status-dot,.proof-dot{width:6px;height:6px;display:inline-block;border-radius:50%;background:#d98b78}
 .announcement-inner a{color:#e8a394}
-.announcement-inner a span{margin-left:8px}
+.announcement-inner a span.arrow-icon{margin-left:8px}
+.arrow-icon{display:inline-block;flex:0 0 auto;width:13px;height:13px;background-color:currentColor;-webkit-mask:url("../assets/arrow.svg") center/contain no-repeat;mask:url("../assets/arrow.svg") center/contain no-repeat;vertical-align:middle}
+.arrow-up-right{transform:rotate(-45deg)}
+.arrow-down-right{transform:rotate(45deg)}
+.arrow-down{transform:rotate(90deg)}
+.arrow-up{transform:rotate(-90deg)}
+.button .arrow-icon{width:14px;height:14px}
+.department-link .arrow-icon{width:13px;height:13px}
+.standard-mark.arrow-icon{width:14px;height:14px}
 .site-header{position:sticky;top:0;z-index:20;height:76px;background:rgba(244,240,233,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:30px}
 .brand,.footer-brand{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.18em}
