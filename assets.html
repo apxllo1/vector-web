@@ -3,46 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#21191d">
+  <meta name="theme-color" content="#f3eee7">
   <meta name="description" content="The VECTOR brand identity, logo artwork and colour palette.">
   <title>Brand assets — VECTOR</title>
   <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/assets.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="shell nav">
-    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="42" height="42"><span>VECTOR</span></a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="index.html#about">About</a><a href="index.html#services">Capabilities</a><a href="index.html#approach">Approach</a><a href="assets.html" aria-current="page">Assets</a><a class="nav-cta" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
-    </nav>
-    <details class="mobile-menu">
-      <summary aria-label="Open navigation menu"><span></span><span></span></summary>
-      <nav aria-label="Mobile navigation"><a href="index.html#about">About</a><a href="index.html#services">Capabilities</a><a href="index.html#approach">Approach</a><a href="assets.html">Brand assets</a><a href="index.html#contact">Contact</a></nav>
-    </details>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34"><span>VECTOR</span></a>
+      <nav class="navlinks" aria-label="Main navigation"><a href="index.html#shop">Shop</a><a href="index.html#collections">Collections</a><a href="index.html#about">About</a></nav>
+      <a class="nav-note" href="index.html">BACK TO STORE <span>↗</span></a>
+      <details class="mobile-menu"><summary aria-label="Open navigation menu"><span></span><span></span></summary><nav aria-label="Mobile navigation"><a href="index.html#shop">Shop</a><a href="index.html#collections">Collections</a><a href="index.html#about">About</a></nav></details>
+    </div>
   </header>
   <main class="shell assets-main" id="main">
-    <section class="assets-hero"><div class="eyebrow">Brand resources</div><h1>The VECTOR<br><em>identity.</em></h1><p>A home for the core visual assets and colour references used across the VECTOR website. Use these files to keep the brand consistent.</p></section>
+    <section class="assets-hero"><p class="eyebrow">BRAND RESOURCES</p><h1>The VECTOR<br><em>identity.</em></h1><p>Logo artwork and colour references for keeping the VECTOR storefront consistent.</p></section>
     <section class="asset-grid" aria-label="Brand resources">
       <article class="asset-panel">
         <div class="logo-stage"><img src="assets/icon.png" alt="Supplied VECTOR logo artwork" width="292" height="293"></div>
-        <h2>Primary logo</h2><p>The supplied VECTOR artwork, prepared as a PNG for use as the site icon and brand image.</p>
+        <h2>Primary logo</h2><p>The supplied VECTOR artwork, used as the site icon and brand image.</p>
         <a class="download" href="assets/icon.png" download>DOWNLOAD ICON.PNG <span aria-hidden="true">↗</span></a>
         <dl class="asset-meta"><div><dt>File</dt><dd>assets/icon.png</dd></div><div><dt>Format</dt><dd>PNG</dd></div><div><dt>Usage</dt><dd>Favicon, brand mark, social/avatar image</dd></div></dl>
       </article>
       <article class="asset-panel">
-        <h2>Colour palette</h2><p>The website's core palette is inspired by the supplied artwork.</p>
+        <h2>Colour palette</h2><p>The updated storefront uses a warm paper base with burgundy and coral accents.</p>
         <div class="swatches" aria-label="Brand colour swatches">
-          <div class="swatch ink">INK <span>#21191D</span></div><div class="swatch wine">WINE <span>#432D34</span></div>
-          <div class="swatch rose">ROSE <span>#8B4C57</span></div><div class="swatch coral">CORAL <span>#E88B78</span></div>
-          <div class="swatch cream">CREAM <span>#F6F0E9</span></div><div class="swatch muted">MUTED <span>#BCAEB0</span></div>
+          <div class="swatch ink">INK <span>#241C1E</span></div><div class="swatch wine">WINE <span>#492B34</span></div>
+          <div class="swatch coral">CORAL <span>#D77F70</span></div><div class="swatch paper">PAPER <span>#F3EEE7</span></div>
+          <div class="swatch deep">DEEP WINE <span>#352129</span></div><div class="swatch muted">MUTED <span>#716669</span></div>
         </div>
-        <dl class="asset-meta"><div><dt>Typography</dt><dd>System sans-serif + Georgia editorial serif</dd></div><div><dt>Style</dt><dd>Minimal, warm, high contrast</dd></div></dl>
+        <dl class="asset-meta"><div><dt>Typography</dt><dd>DM Sans, DM Serif Display and DM Mono</dd></div><div><dt>Direction</dt><dd>Editorial, restrained, warm and legible</dd></div></dl>
       </article>
     </section>
   </main>
-  <footer class="shell footer"><a class="footer-brand" href="index.html"><img src="assets/icon.png" alt="" width="27" height="27"><span>VECTOR</span></a><span>© <span id="year"></span> VECTOR. All rights reserved.</span><a href="index.html">BACK TO HOME ↗</a></footer>
+  <footer class="footer"><div class="shell footer-inner"><a class="footer-brand" href="index.html"><img src="assets/icon.png" alt="" width="27" height="27"><span>VECTOR</span></a><span>© <span id="year"></span> VECTOR</span><a href="index.html">BACK TO STORE ↗</a></div></footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
