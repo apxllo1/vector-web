@@ -4,49 +4,47 @@
 
 # VECTOR
 
-**A curated storefront for digital files, downloads and legitimate software keys.**
+**A considered storefront for useful digital goods.**
 
 [![Stars](https://img.shields.io/github/stars/apxllo1/vector-web?style=for-the-badge&color=8b4c57)](https://github.com/apxllo1/vector-web/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/apxllo1/vector-web?style=for-the-badge&color=432d34)](https://github.com/apxllo1/vector-web/commits/main)
 [![Pages workflow](https://img.shields.io/github/actions/workflow/status/apxllo1/vector-web/pages.yml?branch=main&style=for-the-badge&label=pages%20deploy)](https://github.com/apxllo1/vector-web/actions/workflows/pages.yml)
-![Version](https://img.shields.io/badge/version-0.2.0-e88b78?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-storefront%20foundation-f6f0e9?style=for-the-badge)
+
+[Live preview](https://apxllo1.github.io/vector-web/) · [Source code](https://github.com/apxllo1/vector-web)
 
 </div>
 
 ---
 
-## Overview
+## About
 
-VECTOR is a digital-goods storefront foundation. The website is designed to present downloadable files, creator resources and legitimate software activation products with clear descriptions and purchase information.
+VECTOR is an independent digital-goods storefront concept for useful downloads, creator resources and legitimate software products. The design puts clear product information, compatibility and transparent delivery expectations first.
 
-**Current state:** the storefront design and category structure are in place. The product catalog, payment provider and automated digital delivery have not yet been connected. No live products, prices or checkout are advertised.
+**Current status:** the public site is a visual storefront preview. There are no live product listings, prices, payment processing, customer accounts or automated digital delivery. The site does not accept purchases.
 
-## Storefront sections
+## Experience
 
-| Section | Purpose |
-| --- | --- |
-| **Shop** | Featured catalog area and product cards |
-| **Files & downloads** | Downloadable files, templates and resources |
-| **Software keys** | Legitimate software activation products |
-| **Creator resources** | Digital assets and useful tools |
-| **How it works** | Product details, checkout and delivery expectations |
-| **Brand assets** | Logo artwork and brand colour reference |
+- Editorial storefront design using the existing VECTOR identity
+- Responsive desktop and mobile navigation
+- Category previews and a clear catalog empty state
+- Expandable FAQ answers
+- Copy-store-link interaction
+- Subtle scroll reveal with reduced-motion support
+- Dedicated brand assets page
 
 ## Technology
 
 - Semantic HTML
 - Responsive CSS
 - Vanilla JavaScript
+- GitHub Pages deployment
 - No build system or package installation required
 
-## Live preview
-
-When GitHub Pages is enabled and the Pages workflow succeeds, the storefront is published at:
+## Preview
 
 https://apxllo1.github.io/vector-web/
 
-Deployment is handled by `.github/workflows/pages.yml` on pushes to `main` and can also be started manually from the Actions tab.
+GitHub Pages deploys from the `main` branch through `.github/workflows/pages.yml`.
 
 ## Run locally
 
@@ -61,61 +59,47 @@ Open `index.html` in a browser.
 
 ```text
 vector-web/
+├── .agents/skills/frontend-design/SKILL.md
 ├── .github/workflows/pages.yml
 ├── assets/
 │   └── icon.png
 ├── css/
 │   ├── styles.css
 │   └── assets.css
+├── js/
+│   └── site.js
 ├── index.html
 ├── assets.html
 ├── VERSION
 ├── CHANGELOG.md
-├── CONTRIBUTING.md
-└── README.md
+└── CONTRIBUTING.md
 ```
 
-## Brand palette
+## Brand
 
-| Ink | Wine | Rose | Coral | Cream | Muted |
-| --- | --- | --- | --- | --- | --- |
-| `#21191D` | `#432D34` | `#8B4C57` | `#E88B78` | `#F6F0E9` | `#BCAEB0` |
+The supplied artwork lives at `assets/icon.png`. The storefront uses warm paper, burgundy and coral with DM Sans, DM Serif Display and DM Mono.
 
-The supplied brand artwork is stored at `assets/icon.png`.
+## Roadmap
 
-## Store functionality roadmap
-
-- [x] Storefront landing page and category presentation
-- [x] Responsive navigation and accessibility foundations
+- [x] Storefront design and responsive layout
 - [x] Brand assets page
-- [ ] Add real product listings, descriptions and prices
-- [ ] Connect a suitable payment/checkout provider
-- [ ] Implement secure post-purchase file delivery
-- [ ] Implement legitimate software-key fulfilment and support process
-- [ ] Publish storefront and test end-to-end purchase flow
+- [x] Mobile navigation and FAQ interactions
+- [x] Accessibility and reduced-motion foundations
+- [ ] Publish real product listings, details and prices
+- [ ] Choose and configure a suitable payment provider
+- [ ] Build and test secure digital delivery
+- [ ] Complete an end-to-end purchase test before accepting orders
 
-Do not collect payment or promise automated delivery until the relevant provider and fulfilment workflow have been configured and tested.
+Do not collect payment or promise fulfilment until the payment and delivery systems are configured and tested.
 
-## Versioning
+## Contributing
 
-The project follows semantic versioning. Current version: `0.2.0` — storefront foundation.
-
-See [CHANGELOG.md](CHANGELOG.md) for release history.
-
-## Commit conventions
-
-- `feat:` new functionality or pages
-- `fix:` bug fixes
-- `refactor:` internal code organization
-- `style:` visual-only changes
-- `docs:` documentation
-- `chore:` maintenance and tooling
-- `test:` tests and validation
+Use the project design guidance in `.agents/skills/frontend-design/SKILL.md` when making visual changes. Keep the interface honest: never add fictional products, reviews, prices, payment badges or delivery claims.
 
 ---
 
 <div align="center">
 
-**VECTOR** · Digital goods, made simple.
+**VECTOR®** · Good digital goods, thoughtfully selected.
 
 </div>
