@@ -1,9 +1,48 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#21191d"><title>Brand assets — VECTOR</title><link rel="icon" type="image/png" href="assets/icon.png"><link rel="stylesheet" href="css/styles.css"><style>
-.assets-hero{padding:100px 0 65px}.assets-hero h1{font:400 clamp(52px,8vw,88px)/.98 var(--serif);letter-spacing:-.05em;margin:25px 0}.assets-hero p{color:#c7b9b9;max-width:560px;line-height:1.8}.asset-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;padding:0 0 100px}.asset-panel{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.01));padding:30px}.logo-stage{min-height:380px;display:grid;place-items:center;background:radial-gradient(circle at 50% 48%,#69434a,#2b2025 70%);border-radius:4px}.logo-stage img{width:min(75%,340px);height:auto;border-radius:28px}.asset-panel h2{font:400 27px var(--serif);margin:0 0 10px}.asset-panel p{font-size:13px;color:#bcaeb0;line-height:1.75}.download{display:inline-flex;margin-top:16px;padding:12px 16px;border:1px solid rgba(246,240,233,.3);font-size:11px;letter-spacing:.08em}.swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:25px}.swatch{height:78px;border-radius:3px;padding:10px;display:flex;align-items:end;color:white;font-size:10px;letter-spacing:.08em}.asset-meta{margin-top:22px;color:#bcaeb0;font-size:12px;line-height:1.9}.asset-meta strong{color:var(--cream);font-weight:600}@media(max-width:760px){.asset-grid{grid-template-columns:1fr}.assets-hero{padding:70px 0 45px}.logo-stage{min-height:280px}}
-</style></head><body id="top">
-<header class="shell nav"><a class="brand" href="index.html"><img src="assets/icon.png" alt="VECTOR logo"><span>VECTOR</span></a><nav class="navlinks" aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#services">Capabilities</a><a href="index.html#approach">Approach</a><a href="assets.html">Assets</a><a class="nav-cta" href="index.html#contact">Let's talk ↗</a></nav></header>
-<main class="shell"><section class="assets-hero"><div class="eyebrow">Brand resources</div><h1>The VECTOR<br><em style="color:var(--coral)">identity.</em></h1><p>A small home for the core visual assets and colour references used across the VECTOR website. Use these files to keep the brand consistent.</p></section>
-<section class="asset-grid"><article class="asset-panel"><div class="logo-stage"><img src="assets/icon.png" alt="VECTOR logo artwork"></div><h2>Primary logo</h2><p>The supplied VECTOR artwork, prepared as a PNG for use as the site icon and brand image.</p><a class="download" href="assets/icon.png" download>DOWNLOAD ICON.PNG ↗</a><div class="asset-meta"><strong>File</strong> — assets/icon.png<br><strong>Format</strong> — PNG<br><strong>Usage</strong> — favicon, brand mark, social/avatar image</div></article>
-<article class="asset-panel"><h2>Colour palette</h2><p>The website's core palette is sampled as a visual system inspired by the supplied artwork.</p><div class="swatches"><div class="swatch" style="background:#21191d">INK · #21191D</div><div class="swatch" style="background:#432d34">WINE · #432D34</div><div class="swatch" style="background:#8b4c57">ROSE · #8B4C57</div><div class="swatch" style="background:#e88b78;color:#21191d">CORAL · #E88B78</div><div class="swatch" style="background:#f6f0e9;color:#21191d">CREAM · #F6F0E9</div><div class="swatch" style="background:#bcaeb0;color:#21191d">MUTED · #BCAEB0</div></div><div class="asset-meta"><strong>Typography</strong> — system sans-serif + Georgia editorial serif<br><strong>Style</strong> — minimal, warm, high contrast</div></article></section></main>
-<footer class="shell footer"><div class="footer-brand"><img src="assets/icon.png" alt=""><span>VECTOR</span></div><span>© <span id="year"></span> VECTOR. All rights reserved.</span><a href="index.html">BACK TO HOME ↗</a></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21191d">
+  <meta name="description" content="The VECTOR brand identity, logo artwork and colour palette.">
+  <title>Brand assets — VECTOR</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/assets.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell nav">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="42" height="42"><span>VECTOR</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="index.html#about">About</a><a href="index.html#services">Capabilities</a><a href="index.html#approach">Approach</a><a href="assets.html" aria-current="page">Assets</a><a class="nav-cta" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+    </nav>
+    <details class="mobile-menu">
+      <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+      <nav aria-label="Mobile navigation"><a href="index.html#about">About</a><a href="index.html#services">Capabilities</a><a href="index.html#approach">Approach</a><a href="assets.html">Brand assets</a><a href="index.html#contact">Contact</a></nav>
+    </details>
+  </header>
+  <main class="shell assets-main" id="main">
+    <section class="assets-hero"><div class="eyebrow">Brand resources</div><h1>The VECTOR<br><em>identity.</em></h1><p>A home for the core visual assets and colour references used across the VECTOR website. Use these files to keep the brand consistent.</p></section>
+    <section class="asset-grid" aria-label="Brand resources">
+      <article class="asset-panel">
+        <div class="logo-stage"><img src="assets/icon.png" alt="Supplied VECTOR logo artwork" width="292" height="293"></div>
+        <h2>Primary logo</h2><p>The supplied VECTOR artwork, prepared as a PNG for use as the site icon and brand image.</p>
+        <a class="download" href="assets/icon.png" download>DOWNLOAD ICON.PNG <span aria-hidden="true">↗</span></a>
+        <dl class="asset-meta"><div><dt>File</dt><dd>assets/icon.png</dd></div><div><dt>Format</dt><dd>PNG</dd></div><div><dt>Usage</dt><dd>Favicon, brand mark, social/avatar image</dd></div></dl>
+      </article>
+      <article class="asset-panel">
+        <h2>Colour palette</h2><p>The website's core palette is inspired by the supplied artwork.</p>
+        <div class="swatches" aria-label="Brand colour swatches">
+          <div class="swatch ink">INK <span>#21191D</span></div><div class="swatch wine">WINE <span>#432D34</span></div>
+          <div class="swatch rose">ROSE <span>#8B4C57</span></div><div class="swatch coral">CORAL <span>#E88B78</span></div>
+          <div class="swatch cream">CREAM <span>#F6F0E9</span></div><div class="swatch muted">MUTED <span>#BCAEB0</span></div>
+        </div>
+        <dl class="asset-meta"><div><dt>Typography</dt><dd>System sans-serif + Georgia editorial serif</dd></div><div><dt>Style</dt><dd>Minimal, warm, high contrast</dd></div></dl>
+      </article>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="footer-brand" href="index.html"><img src="assets/icon.png" alt="" width="27" height="27"><span>VECTOR</span></a><span>© <span id="year"></span> VECTOR. All rights reserved.</span><a href="index.html">BACK TO HOME ↗</a></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
