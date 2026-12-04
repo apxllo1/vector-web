@@ -4,133 +4,110 @@
 
 # VECTOR
 
-**A considered digital presence for a company built around ideas.**
+**A curated storefront for digital files, downloads and legitimate software keys.**
 
 [![Stars](https://img.shields.io/github/stars/apxllo1/vector-web?style=for-the-badge&color=8b4c57)](https://github.com/apxllo1/vector-web/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/apxllo1/vector-web?style=for-the-badge&color=432d34)](https://github.com/apxllo1/vector-web/commits/main)
 [![Pages workflow](https://img.shields.io/github/actions/workflow/status/apxllo1/vector-web/pages.yml?branch=main&style=for-the-badge&label=pages%20deploy)](https://github.com/apxllo1/vector-web/actions/workflows/pages.yml)
-![Version](https://img.shields.io/badge/version-0.1.0-e88b78?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-in%20development-f6f0e9?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-0.2.0-e88b78?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-storefront%20foundation-f6f0e9?style=for-the-badge)
 
 </div>
 
 ---
 
-## Project overview
+## Overview
 
-VECTOR is a responsive, static company website with a dedicated brand-assets page. The project uses semantic HTML and a shared CSS layer to keep the experience lightweight, easy to maintain, and straightforward to host.
+VECTOR is a digital-goods storefront foundation. The website is designed to present downloadable files, creator resources and legitimate software activation products with clear descriptions and purchase information.
 
-| Project | Details |
+**Current state:** the storefront design and category structure are in place. The product catalog, payment provider and automated digital delivery have not yet been connected. No live products, prices or checkout are advertised.
+
+## Storefront sections
+
+| Section | Purpose |
 | --- | --- |
-| **Current version** | `0.1.0` — initial foundation |
-| **Status** | In development |
-| **Stack** | HTML · CSS · Vanilla JavaScript |
-| **Build system** | None required |
-| **Default branch** | `main` |
-| **Hosting** | GitHub Pages workflow prepared; publishing not enabled yet |
+| **Shop** | Featured catalog area and product cards |
+| **Files & downloads** | Downloadable files, templates and resources |
+| **Software keys** | Legitimate software activation products |
+| **Creator resources** | Digital assets and useful tools |
+| **How it works** | Product details, checkout and delivery expectations |
+| **Brand assets** | Logo artwork and brand colour reference |
 
-## What's inside
+## Technology
 
-| Area | Description |
-| --- | --- |
-| **Company landing page** | Main introduction, capabilities, approach, and contact section |
-| **Brand assets** | Logo preview, downloadable PNG, and colour references |
-| **Shared styles** | Central stylesheet for consistent layout and visual design |
-| **Automated deployment** | GitHub Actions workflow prepared for GitHub Pages |
+- Semantic HTML
+- Responsive CSS
+- Vanilla JavaScript
+- No build system or package installation required
 
-## Preview locally
-
-No package installation or build command is needed.
-
-1. Clone the repository.
-2. Open `index.html` in a browser.
-3. Use the navigation to visit the brand-assets page.
+## Run locally
 
 ```bash
 git clone https://github.com/apxllo1/vector-web.git
 cd vector-web
 ```
 
-## Repository layout
+Open `index.html` in a browser.
+
+## Project structure
 
 ```text
 vector-web/
-├── .github/
-│   └── workflows/
-│       └── pages.yml      # GitHub Pages deployment
+├── .github/workflows/pages.yml
 ├── assets/
-│   └── icon.png           # VECTOR brand artwork
+│   └── icon.png
 ├── css/
-│   └── styles.css         # Shared styles
-├── index.html             # Main website
-├── assets.html            # Brand assets page
-├── VERSION                # Current project version
-├── CHANGELOG.md           # Release history
-├── CONTRIBUTING.md        # Contribution and commit guide
+│   ├── styles.css
+│   └── assets.css
+├── index.html
+├── assets.html
+├── VERSION
+├── CHANGELOG.md
+├── CONTRIBUTING.md
 └── README.md
 ```
 
-## Brand system
+## Brand palette
 
-| Token | Value |
-| --- | --- |
-| Ink | `#21191D` |
-| Wine | `#432D34` |
-| Rose | `#8B4C57` |
-| Coral | `#E88B78` |
-| Cream | `#F6F0E9` |
-| Muted | `#BCAEB0` |
+| Ink | Wine | Rose | Coral | Cream | Muted |
+| --- | --- | --- | --- | --- | --- |
+| `#21191D` | `#432D34` | `#8B4C57` | `#E88B78` | `#F6F0E9` | `#BCAEB0` |
 
-The supplied VECTOR artwork is stored at `assets/icon.png` and is used as the site icon and brand mark.
+The supplied brand artwork is stored at `assets/icon.png`.
+
+## Store functionality roadmap
+
+- [x] Storefront landing page and category presentation
+- [x] Responsive navigation and accessibility foundations
+- [x] Brand assets page
+- [ ] Add real product listings, descriptions and prices
+- [ ] Connect a suitable payment/checkout provider
+- [ ] Implement secure post-purchase file delivery
+- [ ] Implement legitimate software-key fulfilment and support process
+- [ ] Publish storefront and test end-to-end purchase flow
+
+Do not collect payment or promise automated delivery until the relevant provider and fulfilment workflow have been configured and tested.
 
 ## Versioning
 
-The project follows semantic versioning:
+The project follows semantic versioning. Current version: `0.2.0` — storefront foundation.
 
-- **MAJOR** — incompatible changes to the website or project structure.
-- **MINOR** — new backward-compatible pages or functionality.
-- **PATCH** — backward-compatible fixes and refinements.
+See [CHANGELOG.md](CHANGELOG.md) for release history.
 
-The current `0.1.0` version marks the initial website foundation. It is a project version, not a claim of a published package release.
+## Commit conventions
 
-See [CHANGELOG.md](CHANGELOG.md) for the release history.
-
-## Deployment
-
-A GitHub Actions workflow is included at `.github/workflows/pages.yml`. Once GitHub Pages is enabled for this repository and its source is set to **GitHub Actions**, pushes to `main` can publish the static site automatically.
-
-**Current hosting note:** this repository is private. GitHub Pages on GitHub Free requires a public repository; alternatively, private-repository Pages hosting requires an eligible paid plan. The repository visibility has not been changed.
-
-## Commit convention
-
-Commits use [Conventional Commits](https://www.conventionalcommits.org/):
-
-| Prefix | Use |
-| --- | --- |
-| `feat:` | New feature or page |
-| `fix:` | Bug fix |
-| `refactor:` | Code organization without behavior changes |
-| `style:` | Visual-only changes |
-| `docs:` | Documentation |
-| `chore:` | Maintenance and tooling |
-| `test:` | Tests and validation |
-
-Examples: `feat: add brand assets page`, `fix: improve mobile navigation`, `docs: update deployment guide`.
-
-## Inspiration & documentation
-
-The repository presentation takes cues from large, well-maintained open-source projects:
-
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) — concise orientation and scannable sections. **547k+ stars** when checked.
-- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — clear project context and contributor-facing documentation. **459k+ stars** when checked.
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — a focused project statement and direct navigation. **567k+ stars** when checked.
-
-Star counts change over time. These are inspiration references, not affiliations or endorsements.
+- `feat:` new functionality or pages
+- `fix:` bug fixes
+- `refactor:` internal code organization
+- `style:` visual-only changes
+- `docs:` documentation
+- `chore:` maintenance and tooling
+- `test:` tests and validation
 
 ---
 
 <div align="center">
 
-**VECTOR** · Built with intent.
+**VECTOR** · Digital goods, made simple.
 
 </div>
