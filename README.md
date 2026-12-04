@@ -40,6 +40,14 @@ VECTOR is a digital-goods storefront foundation. The website is designed to pres
 - Vanilla JavaScript
 - No build system or package installation required
 
+## Live preview
+
+When GitHub Pages is enabled and the Pages workflow succeeds, the storefront is published at:
+
+https://apxllo1.github.io/vector-web/
+
+Deployment is handled by `.github/workflows/pages.yml` on pushes to `main` and can also be started manually from the Actions tab.
+
 ## Run locally
 
 ```bash
