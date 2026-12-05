@@ -61,10 +61,10 @@ img{display:block;max-width:100%;height:auto}
 .mobile-menu nav a:hover{background:rgba(86,59,68,.07)}
 /* Hero: retain VECTOR's editorial two-column story, with Astrix's crisp spacing. */
 .hero{position:relative;overflow:hidden;background:transparent;color:var(--wine-deep);border-radius:0}
-.hero-layout{min-height:620px;display:grid;grid-template-columns:minmax(0,.96fr) minmax(360px,1.04fr);align-items:center;gap:clamp(42px,7vw,92px);padding-top:112px;padding-bottom:54px}
+.hero-layout{width:min(1280px,calc(100% - 40px));min-height:620px;display:grid;grid-template-columns:minmax(0,.96fr) minmax(360px,1.04fr);align-items:center;gap:clamp(42px,7vw,92px);margin-inline:auto;padding:112px clamp(34px,5vw,68px) 54px;border:1px solid rgba(255,255,255,.82);border-radius:28px;background:rgba(255,250,248,.94);box-shadow:0 20px 58px rgba(68,48,57,.14);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
 /* Soft glass surfaces keep the opening copy readable over the supplied artwork. */
-.hero-copy{position:relative;padding:clamp(24px,3.2vw,38px);border:1px solid rgba(255,255,255,.72);border-radius:22px;background:rgba(255,250,248,.78);box-shadow:0 16px 44px rgba(68,48,57,.10);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.hero-index{padding:10px 22px;border:1px solid rgba(255,255,255,.72);border-radius:20px;background:rgba(255,250,248,.72);box-shadow:0 16px 44px rgba(68,48,57,.08);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.hero-copy{position:relative;min-width:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.hero-index{min-width:0;padding:10px 0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .eyebrow{display:flex;align-items:center;gap:10px;margin:0;color:var(--wine);font:700 9px/1.6 var(--mono);letter-spacing:.15em}
 .eyebrow>span{color:#866a70}
 .hero h1{margin:27px 0 20px;font:400 clamp(70px,8vw,108px)/.91 var(--serif);letter-spacing:-.055em;color:var(--wine-deep)}
@@ -80,7 +80,7 @@ img{display:block;max-width:100%;height:auto}
 .hero-proof{display:flex;align-items:center;gap:10px;margin-top:42px;color:#684e55;font:9px var(--mono);letter-spacing:.06em}
 .proof-dot{background:var(--wine);box-shadow:0 0 0 4px rgba(86,59,68,.12)}
 .proof-divider{opacity:.55}
-.hero-index{display:block;align-self:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hero-index{display:block;align-self:center}
 .hero-index-head{display:flex;justify-content:space-between;padding:13px 0;color:#715960;font:9px var(--mono);letter-spacing:.09em}
 .hero-index>a{display:grid;grid-template-columns:34px minmax(0,1fr) 16px;align-items:center;gap:13px;padding:20px 4px;border-top:1px solid var(--line-soft);transition:padding .22s var(--ease),background .22s}
 .hero-index>a:hover{padding-inline:12px;background:rgba(255,255,255,.19)}
@@ -214,9 +214,9 @@ img{display:block;max-width:100%;height:auto}
   .brand img{width:29px;height:29px}
   .navlinks,.nav-action{display:none}
   .mobile-menu{display:block}
-  .hero-layout{min-height:0;padding-top:94px;padding-bottom:34px;gap:32px}
-  .hero-copy{padding:25px 22px;border-radius:18px}
-  .hero-index{padding:8px 16px;border-radius:17px}
+  .hero-layout{width:calc(100% - 26px);min-height:0;padding:94px 22px 34px;gap:32px;border-radius:22px}
+  .hero-copy{padding:0;border-radius:0}
+  .hero-index{padding:8px 0;border-radius:0}
   .hero h1{font-size:clamp(65px,16vw,88px)}
   .hero-description{font-size:13px}
   .hero-actions{align-items:flex-start;flex-direction:column;gap:14px}
