@@ -112,20 +112,34 @@ img{display:block;max-width:100%;height:auto}
 .underlined-link span{color:var(--wine)}
 .underlined-link:hover{color:#8a4f5e}
 /* Category rows: interactive through subtle shifts, never oversized decoration. */
+/* Artwork-led category cards, adapted from Astrix's image-tile system. */
 .departments-section{width:100%;margin:0;padding:98px 0 104px;border-top:1px solid rgba(68,48,57,.16);border-bottom:1px solid rgba(68,48,57,.16);border-radius:0;background:rgba(255,250,248,.13);color:var(--wine-deep)}
 .section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:36px}
 .section-heading .eyebrow{margin-bottom:18px}
 .section-heading h2{font-size:clamp(52px,6vw,74px)}
 .section-lead{max-width:350px;margin:0 0 5px;color:#6d555c;font-size:13px;line-height:1.8}
-.department-list{border-top:1px solid var(--line)}
-.department{min-height:88px;display:grid;grid-template-columns:48px minmax(0,1fr) 110px 16px;align-items:center;gap:17px;padding:0 8px;border-bottom:1px solid var(--line-soft);transition:padding .22s var(--ease),background .22s}
-.department:hover{padding-inline:16px;background:rgba(255,255,255,.2)}
-.department-index{color:#89636c;font:9px var(--mono);letter-spacing:.08em}
+.department-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.department{position:relative;display:flex;min-width:0;flex-direction:column;gap:0;padding:0;border:0;border-radius:17px;color:var(--wine-deep);text-decoration:none;transition:transform .28s var(--ease),filter .28s ease}
+.department:before{content:"";position:absolute;inset:-7px;border:1px solid transparent;border-radius:23px;pointer-events:none;opacity:0;transition:opacity .3s,border-color .3s,box-shadow .3s}
+.department-art{position:relative;display:flex;aspect-ratio:1.42/1;overflow:hidden;flex-direction:column;justify-content:space-between;padding:18px;border:1px solid rgba(255,255,255,.72);border-radius:15px;background-image:linear-gradient(145deg,rgba(255,255,255,.1),rgba(68,48,57,.14)),url("../assets/background.png");background-size:cover;background-position:center;box-shadow:0 12px 30px rgba(68,48,57,.12);isolation:isolate;transition:border-color .3s,box-shadow .3s,transform .3s}
+.department-files .department-art{background-position:18% 30%}
+.department-software .department-art{background-position:50% 55%}
+.department-creative .department-art{background-position:82% 70%}
+.department-art:after{content:"";position:absolute;z-index:1;inset:-65% -35%;pointer-events:none;background:linear-gradient(112deg,transparent 38%,rgba(255,255,255,.05) 44%,rgba(255,255,255,.58) 49%,rgba(255,255,255,.12) 53%,transparent 60%);transform:translateX(-75%) rotate(8deg);transition:transform .75s var(--ease)}
+.department-art-mark,.department-art-label{position:relative;z-index:2;color:#563b44;text-shadow:0 1px 12px rgba(255,255,255,.55)}
+.department-art-mark{font:400 clamp(42px,5vw,68px)/.9 var(--serif);letter-spacing:-.07em}
+.department-art-label{align-self:flex-start;padding:7px 9px;border:1px solid rgba(86,59,68,.22);border-radius:999px;background:rgba(255,250,248,.38);backdrop-filter:blur(8px);font:8px var(--mono);letter-spacing:.11em}
+.department-copy{display:block;padding:17px 3px 0}
 .department-copy strong{display:block;color:var(--wine-deep);font:400 22px var(--serif)}
-.department-copy small{display:block;margin-top:4px;color:#765e64;font-size:11px}
-.department-type{color:#80666c;font:8px var(--mono);letter-spacing:.08em}
-.department>.arrow-icon{color:var(--wine)}
-.department-note{margin:17px 0 0;color:#765e64;font-size:10px}
+.department-copy small{display:block;margin-top:5px;color:#765e64;font-size:11px;line-height:1.6}
+.department-meta{display:flex;align-items:center;justify-content:space-between;margin-top:15px;padding:11px 3px 0;border-top:1px solid var(--line-soft);color:#80666c;font:8px var(--mono);letter-spacing:.1em}
+.department-meta .arrow-icon{color:var(--wine);transition:transform .25s}
+.department:hover,.department:focus-visible{transform:translateY(-4px)}
+.department:hover:before,.department:focus-visible:before{opacity:1;border-color:rgba(151,110,125,.38);box-shadow:0 0 0 1px rgba(151,110,125,.06),0 0 30px rgba(120,75,93,.12),inset 0 0 22px rgba(255,255,255,.12)}
+.department:hover .department-art,.department:focus-visible .department-art{border-color:rgba(255,255,255,.95);box-shadow:0 16px 38px rgba(68,48,57,.18),0 0 28px rgba(120,75,93,.12);transform:scale(1.012)}
+.department:hover .department-art:after,.department:focus-visible .department-art:after{transform:translateX(75%) rotate(8deg)}
+.department:hover .department-meta .arrow-icon,.department:focus-visible .department-meta .arrow-icon{transform:translate(2px,-2px)}
+.department-note{margin:18px 0 0;color:#765e64;font-size:10px}
 .department-note span{color:var(--wine)}
 .standard-section{padding:108px 0 112px}
 .standard-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(42px,8vw,112px)}
