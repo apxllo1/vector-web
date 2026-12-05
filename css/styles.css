@@ -32,8 +32,6 @@ img{display:block;max-width:100%;height:auto}
 .shell{width:var(--shell);margin-inline:auto}
 .skip-link{position:fixed;z-index:100;top:12px;left:14px;padding:11px 16px;border-radius:999px;background:var(--wine-deep);color:#fff;transform:translateY(-160%);transition:transform .2s}
 .skip-link:focus{transform:translateY(0)}
-/* A light veil keeps the supplied artwork visible while preserving legibility. */
-body:before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background:rgba(255,239,235,.13)}
 .announcement{color:var(--wine-deep);background:rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.28);font:9px var(--mono);letter-spacing:.09em}
 .announcement-inner{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .announcement-inner>span{display:flex;align-items:center;gap:9px}
