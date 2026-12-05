@@ -62,6 +62,9 @@ img{display:block;max-width:100%;height:auto}
 /* Hero: retain VECTOR's editorial two-column story, with Astrix's crisp spacing. */
 .hero{position:relative;overflow:hidden;background:transparent;color:var(--wine-deep);border-radius:0}
 .hero-layout{min-height:620px;display:grid;grid-template-columns:minmax(0,.96fr) minmax(360px,1.04fr);align-items:center;gap:clamp(42px,7vw,92px);padding-top:112px;padding-bottom:54px}
+/* Soft glass surfaces keep the opening copy readable over the supplied artwork. */
+.hero-copy{position:relative;padding:clamp(24px,3.2vw,38px);border:1px solid rgba(255,255,255,.72);border-radius:22px;background:rgba(255,250,248,.78);box-shadow:0 16px 44px rgba(68,48,57,.10);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.hero-index{padding:10px 22px;border:1px solid rgba(255,255,255,.72);border-radius:20px;background:rgba(255,250,248,.72);box-shadow:0 16px 44px rgba(68,48,57,.08);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .eyebrow{display:flex;align-items:center;gap:10px;margin:0;color:var(--wine);font:700 9px/1.6 var(--mono);letter-spacing:.15em}
 .eyebrow>span{color:#866a70}
 .hero h1{margin:27px 0 20px;font:400 clamp(70px,8vw,108px)/.91 var(--serif);letter-spacing:-.055em;color:var(--wine-deep)}
@@ -212,6 +215,8 @@ img{display:block;max-width:100%;height:auto}
   .navlinks,.nav-action{display:none}
   .mobile-menu{display:block}
   .hero-layout{min-height:0;padding-top:94px;padding-bottom:34px;gap:32px}
+  .hero-copy{padding:25px 22px;border-radius:18px}
+  .hero-index{padding:8px 16px;border-radius:17px}
   .hero h1{font-size:clamp(65px,16vw,88px)}
   .hero-description{font-size:13px}
   .hero-actions{align-items:flex-start;flex-direction:column;gap:14px}
